@@ -1,0 +1,39 @@
+/* Cancel.css */
+.status-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background-color: #fff5f5;
+}
+
+.status-card.cancel {
+  background: #ffffff;
+  padding: 50px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(220, 53, 69, 0.1);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+.cancel .icon-wrapper {
+  color: #e74c3c;
+  font-size: 90px;
+  margin-bottom: 15px;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.status-btn.secondary {
+  background-color: #f1f2f6;
+  color: #2f3542;
+}
+
+.status-btn.secondary:hover {
+  background-color: #dfe4ea;
+}
